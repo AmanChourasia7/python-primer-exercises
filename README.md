@@ -22,7 +22,7 @@ Each file is named using the exercise number and a short, descriptive name, e.g.
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 To run any solution:
 
